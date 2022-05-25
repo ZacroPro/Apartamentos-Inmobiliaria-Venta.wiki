@@ -14,7 +14,7 @@
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup| ![image](https://user-images.githubusercontent.com/101824564/170180642-ae4f58cc-d689-495d-8294-eb92b02180ca.png)|
-|       | ![image](https://user-images.githubusercontent.com/101824564/164777116-fba03cd2-7e32-402d-a6ac-8a140c62ca2b.png)| 
+|       | ![image](https://user-images.githubusercontent.com/101824564/170181009-8de595e2-d487-4496-b10d-1a54a0e4c985.png)|
 | Autor | Grimaldo - 28/03/2022 |
 
 
