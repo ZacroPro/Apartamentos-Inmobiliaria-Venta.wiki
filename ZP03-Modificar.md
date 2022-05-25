@@ -6,9 +6,9 @@
 | -----| ---- |
 | Autor | Grimaldo - 28/03/2022 |
 | Nombre | Administrar venta de apartamentos |
-| Descripción |Selecciona el tipo  de apartamento y ingresa el valor a pagar para finalizar realizando la compra usando  valor a pagar , Apartamento , cliente |
-| Datos entrada| valor a pagar , Apartamento , cliente |
-| Datos salida| " Su saldo es : i  falta pagar: i" |
+| Descripción | Suma los valores del saldo para decir cuanto a pagado el usuario y muetsra cuanto falta por pagar del apto saldo , documento , numeroFactura  |
+| Datos entrada| saldo , documento , numeroFactura |
+| Datos salida| Se realiza el cambio en el saldo y la compra del apto |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
@@ -24,12 +24,12 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que el valor a pagar este concorde con  tipo de Apto (Pequeño, Mediano , Grande). |
-| | 5. Validar que la compra este registrada |
-| | 6. Validar que se realizo la factura |
+| 2. Hacer click sobre botón "Realizar Movimiento"| 3. Validar que los datos no estén vacíos  |
+| | 4. Validar que el documento este registrado |
+| | 5. Validar el numero de la factura sea correcto|
+| | 6. Validar que no sea nulo el valor a pagar |
 | | 7. Validar que hay un Apto en uso y no se debe de poder vender |
-| | 8. Generar el mensaje de compra exitosa. |
+| | 8. Se realiza el cambio de saldo  |
 
 ## Excepciones
 
