@@ -8,7 +8,7 @@
 | Nombre | Administrar venta de apartamentos |
 | Descripción |Selecciona el tipo  de apartamento y ingresa el valor a pagar para finalizar realizando la compra usando  valor a pagar , Apartamento , cliente |
 | Datos entrada| valor a pagar , Apartamento , cliente |
-| Datos salida| " Su saldo es : i " |
+| Datos salida| " Su saldo es : i  falta pagar: i" |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
